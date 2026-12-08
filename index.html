@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Rain City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage" aria-label="A 3D world drawn only with text characters"><canvas id="gl"></canvas><canvas id="glow"></canvas><div id="code"><pre id="src"></pre></div><div id="cap"><div id="cap1" contenteditable="true" spellcheck="false">This whole city is made of text</div><div id="cap2" contenteditable="true" spellcheck="false">no images · no 3D models · just text</div></div></div>
+<div id="intro"><div class="card">
+  <p class="sub">No engine, no images, no 3D models. Just text.</p>
+  <h1>NEON RAIN</h1>
+  <p>A walkable city at night, built only from text, and 8 worlds to explore: from a neon city to an Indian bazaar, snowy peaks, the pyramids and a tropical island. Every wall, wave and raindrop on this screen is a letter.</p>
+  <p class="goal">Twelve cats are hiding in the rain. Follow their glowing green eyes.</p>
+  <button id="go">Enter the city</button>
+  <p class="small">Or just watch. It is already walking by itself.</p>
+</div></div>
+<div id="brand">NEON RAIN<span>a city made of text</span></div>
+<div id="tools">
+  <button data-k="o" aria-pressed="false" aria-haspopup="dialog">World</button><button data-k="p" aria-pressed="false">Reel</button><button data-k="c" aria-pressed="false">Cinematic</button><button data-k="g" aria-pressed="false">Drone</button><button data-k="x">HD: High</button><button data-k="v" aria-pressed="false">9:16</button><button data-k="k" aria-pressed="false">Code</button><button data-k="l">Time: Night</button><button data-k="t">Theme: Neon</button><button data-k="r">Weather: Rain</button><button data-k="f" aria-pressed="false">Fireworks</button><button data-k="n" aria-pressed="true">Music</button><button data-k="m" aria-pressed="true">Sound</button><button data-k="h">Hide UI</button>
+</div>
+<div id="side"><div id="hud">Cats 0/12 · 00:00</div><pre id="map"></pre></div>
+<div id="keys"><span><b>WASD</b> move</span><span><b>Mouse</b> look</span><span><b>Shift</b> run</span><span><b>O</b> world</span><span><b>1-8</b> jump to world</span><span><b>P</b> reel</span><span><b>L</b> time of day (Auto: a moving sun)</span><span><b>T</b> theme</span><span><b>R</b> weather</span><span><b>F</b> fireworks</span><span><b>N</b> music</span><span><b>C</b> cinematic</span><span><b>V</b> 9:16</span><span><b>K</b> code</span><span><b>H</b> hide UI</span><span><b>M</b> sound</span><span><b>G</b> drone</span><span><b>X</b> HD quality</span></div>
+<div id="thint">Left thumb walks · right thumb looks</div>
+<div id="worlds" role="dialog" aria-modal="true" aria-labelledby="whd"><div class="wpanel"><div class="whead"><span id="whd">Choose a world</span><button id="wclose" type="button">Close</button></div><div id="wlist"></div></div></div>
+<div id="toast"></div><div id="joy"></div><p id="msg"></p>
+<script src="js/gen.js"></script>
+<script src="js/core.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/city.js"></script>
+<script src="js/terrain.js"></script>
+<script src="js/stream.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
